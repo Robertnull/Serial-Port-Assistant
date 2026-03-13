@@ -1,0 +1,10 @@
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant.csproj.AssemblyReference.cache
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant.Properties.Resources.resources
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant.csproj.GenerateResource.cache
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant.csproj.CoreCompileInputs.cache
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\bin\Debug\SPAssistant V1.1.exe.config
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\bin\Debug\SPAssistant V1.1.exe
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\bin\Debug\SPAssistant V1.1.pdb
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant.Form1.resources
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant V1.1.exe
+E:\MyProjects\SPAssistant\串口助手-工程源码\SPAssistant\obj\Debug\SPAssistant V1.1.pdb
